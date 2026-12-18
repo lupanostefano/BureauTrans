@@ -2,6 +2,8 @@
 
 <div align="center">
 
+**Creato da Stefano Lupano** · [Guarda lo spot con audio · 24 s](https://raw.githubusercontent.com/lupanostefano/BureauTrans/main/video/BureauTrans-Lancio.mp4)
+
 **Windows x64　·　Gratuito　·　Italiano ⇄ Inglese　·　In preparazione per Microsoft Store**
 
 [Guarda il risultato](#un-report-due-lingue)　 · 　[Privacy](PRIVACY.md)　 · 　[Segnala un problema](https://github.com/lupanostefano/BureauTrans/issues)　 · 　[English](EN.md)
@@ -12,9 +14,20 @@
 
 Immagina di ricevere un report in inglese cinque minuti prima di una riunione. Ti serve la versione italiana, con i valori nelle celle giuste, le note a piè di pagina e il grafico accanto al commento. Con **BureauTrans** trascini il file nella finestra, scegli la lingua e salvi una copia tradotta. Puoi farlo anche in modalità aereo.
 
+## Dalla finestra al documento
+
+![BureauTrans con il report pronto per la traduzione](img/app.png)
+
+<details>
+<summary>Vedi il risultato nella coda e il pulsante Scarica</summary>
+
+![Report pronto per il download](img/risultato.png)
+
+</details>
+
 ## Un report, due lingue
 
-Confronta il titolo, la posizione delle colonne e i colori delle righe. Le due pagine vengono dallo stesso report dimostrativo. La seconda è stata prodotta dal motore locale di BureauTrans.
+Confronta il titolo, la posizione delle colonne e i colori delle righe. Le due pagine vengono dallo stesso report dimostrativo. La seconda è stata prodotta dalla versione di sviluppo di BureauTrans. Le immagini e il video mostrano il prototipo di riferimento. Il motore PDF definitivo è in fase di verifica.
 
 ![Report di esempio in inglese e versione italiana prodotta da BureauTrans](img/prima-dopo.png)
 
@@ -42,3 +55,4 @@ La prima versione gratuita per Windows 10 e 11 x64 è in preparazione. Il colleg
 [Apri una segnalazione](https://github.com/lupanostefano/BureauTrans/issues/new) indicando versione di Windows, versione dell’app e formato. **Le segnalazioni sono pubbliche.** Usa dati inventati e rimuovi nomi, percorsi e informazioni riservate. Per problemi di sicurezza leggi [come contattarci privatamente](SECURITY.md).
 
 © Stefano Lupano · BureauTrans è un prodotto proprietario. Questa pagina raccoglie anteprime, documentazione e supporto. I modelli linguistici [OPUS-MT](https://github.com/Helsinki-NLP/Opus-MT) sono dell’Università di Helsinki.
+
