@@ -27,7 +27,7 @@ Immagina di ricevere un report in inglese cinque minuti prima di una riunione. T
 
 ## Un report, due lingue
 
-Confronta il titolo, la posizione delle colonne e i colori delle righe. Le due pagine vengono dallo stesso report dimostrativo. La seconda è stata prodotta dalla versione di sviluppo di BureauTrans. Le immagini e il video mostrano il prototipo di riferimento. Il motore PDF definitivo è in fase di verifica.
+Confronta il titolo, la posizione delle colonne e i colori delle righe. Le due pagine vengono dallo stesso report dimostrativo. La seconda è stata prodotta dalla versione di sviluppo di BureauTrans. Le immagini e il video mostrano la build 1.0.2 con HyperPDF, il motore PDF creato da Stefano Lupano.
 
 ![Report di esempio in inglese e versione italiana prodotta da BureauTrans](img/prima-dopo.png)
 
@@ -55,4 +55,5 @@ La prima versione gratuita per Windows 10 e 11 x64 è in preparazione. Il colleg
 [Apri una segnalazione](https://github.com/lupanostefano/BureauTrans/issues/new) indicando versione di Windows, versione dell’app e formato. **Le segnalazioni sono pubbliche.** Usa dati inventati e rimuovi nomi, percorsi e informazioni riservate. Per problemi di sicurezza leggi [come contattarci privatamente](SECURITY.md).
 
 © Stefano Lupano · BureauTrans è un prodotto proprietario. Questa pagina raccoglie anteprime, documentazione e supporto. I modelli linguistici [OPUS-MT](https://github.com/Helsinki-NLP/Opus-MT) sono dell’Università di Helsinki.
+
 
